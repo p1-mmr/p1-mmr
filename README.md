@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+I have been a security engineer at [@P1sec](https://github.com/P1sec) since 2017.
+
+Feel free to take a look at [@marin-m](https://github.com/marin-m) for my personal profile.
+
 <!--
 **p1-mmr/p1-mmr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
