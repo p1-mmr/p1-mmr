@@ -1,6 +1,6 @@
-## Hi there 👋
+## Hello 👋
 
-I have been a security engineer at [@P1sec](https://github.com/P1sec) since 2017.
+I have been a security engineer at [P1 Security](https://github.com/P1sec) since 2017.
 
 Feel free to take a look at [@marin-m](https://github.com/marin-m) for my personal profile.
 
